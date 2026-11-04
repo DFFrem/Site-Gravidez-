@@ -1,0 +1,406 @@
+
+:root {
+    --blue: #78b9d2;
+    --blue-dark: #397c9b;
+    --blue-light: #eaf7fb;
+    --green: #80b99b;
+    --green-dark: #477d61;
+    --background: #f7fbfa;
+    --white: #ffffff;
+    --text: #355365;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.hero {
+    min-height: 510px;
+    background: linear-gradient(120deg, #dff3fa, #e4f4e9);
+    position: relative;
+    overflow: hidden;
+    padding: 25px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 800;
+    color: var(--blue-dark);
+}
+
+.logo {
+    font-size: 21px;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding-top: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.tag, .eyebrow {
+    color: var(--green-dark);
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.15;
+    margin: 20px 0;
+    color: var(--blue-dark);
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 30px;
+    background: var(--green);
+    color: white;
+    padding: 14px 25px;
+    font-weight: 800;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--green-dark);
+    transform: translateY(-2px);
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 10%;
+    bottom: 10px;
+    font-size: 230px;
+    color: rgba(255,255,255,.45);
+}
+
+.section {
+    padding: 75px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: var(--blue-dark);
+    font-size: clamp(28px, 4vw, 38px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #78909c;
+}
+
+.counter-card, .growth-card, .diary-card {
+    max-width: 850px;
+    margin: auto;
+    background: var(--white);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(70, 130, 150, .08);
+    text-align: center;
+}
+
+.baby-icon {
+    font-size: 42px;
+    color: var(--green);
+}
+
+.counter {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 30px 0;
+}
+
+.counter div {
+    display: flex;
+    flex-direction: column;
+}
+
+.counter strong {
+    font-size: 40px;
+    color: var(--blue-dark);
+}
+
+.counter span {
+    color: #8097a2;
+}
+
+.counter-card h3 {
+    margin-top: 12px;
+}
+
+.counter-card small {
+    display: block;
+    margin-top: 15px;
+    color: #91a0a7;
+}
+
+.growth-section {
+    background: var(--blue-light);
+}
+
+.growth-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.fruit-area {
+    background: #f0f8ef;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.week-label {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--green-dark);
+}
+
+.fruit-emoji {
+    font-size: 100px;
+    margin: 20px 0;
+}
+
+.fruit-area h3 {
+    color: var(--green-dark);
+    font-size: 25px;
+}
+
+.measurement {
+    padding: 18px;
+    border-bottom: 1px solid #edf2f3;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+}
+
+.measurement strong {
+    color: var(--blue-dark);
+    white-space: nowrap;
+}
+
+.week-navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.week-navigation button {
+    border: none;
+    background: var(--blue-dark);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 700;
+}
+
+.week-navigation button:hover {
+    background: var(--green-dark);
+}
+
+.disclaimer {
+    text-align: center;
+    font-size: 12px;
+    color: #718b97;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: auto;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    padding: 25px 0;
+    border-bottom: 1px solid #e5eeee;
+}
+
+.timeline-item > span {
+    background: var(--green);
+    color: white;
+    min-width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.timeline-item h3 {
+    color: var(--blue-dark);
+    margin-bottom: 8px;
+}
+
+.diary-section {
+    background: #eaf5ef;
+}
+
+.diary-card {
+    text-align: left;
+}
+
+.diary-card label {
+    display: block;
+    font-weight: 800;
+    margin: 18px 0 8px;
+}
+
+.diary-card input, .diary-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce8e8;
+    border-radius: 12px;
+    font-family: inherit;
+    outline-color: var(--green);
+}
+
+.diary-card textarea {
+    min-height: 120px;
+    resize: vertical;
+    margin-bottom: 18px;
+}
+
+.memories {
+    margin-top: 25px;
+}
+
+.memory-item {
+    background: var(--blue-light);
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+.memory-item small {
+    color: var(--green-dark);
+    font-weight: 800;
+}
+
+.memory-item p {
+    margin-top: 8px;
+    white-space: pre-wrap;
+}
+
+.memory-item button {
+    margin-top: 12px;
+    border: none;
+    color: #a64d4d;
+    background: transparent;
+    cursor: pointer;
+}
+
+.love-section {
+    text-align: center;
+    padding: 75px 8%;
+    background: linear-gradient(120deg, #dff3fa, #e4f4e9);
+}
+
+.love-section span {
+    color: var(--green);
+    font-size: 40px;
+}
+
+.love-section h2 {
+    color: var(--blue-dark);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.love-section p {
+    margin-bottom: 20px;
+}
+
+.love-section strong {
+    color: var(--green-dark);
+}
+
+footer {
+    background: #397c9b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer small {
+    display: block;
+    margin-top: 7px;
+    opacity: .8;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        min-height: 470px;
+    }
+
+    .hero-content {
+        padding-top: 90px;
+    }
+
+    .hero-decoration {
+        font-size: 150px;
+        right: 3%;
+    }
+
+    .counter {
+        gap: 20px;
+    }
+
+    .counter strong {
+        font-size: 30px;
+    }
+
+    .growth-card {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+    .counter-card {
+        padding: 25px 15px;
+    }
+}

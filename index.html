@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravidez</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="hero">
+    <nav>
+        <div class="logo">♡ Gravidez Duda</div>
+        <span>Duda & Bebê</span>
+    </nav>
+
+    <div class="hero-content">
+        <span class="tag">UM AMOR QUE CRESCE A CADA DIA</span>
+        <h1>Daniel ou<br>Carolina </h1>
+        <p>Registrando cada detalhe do nosso amor.</p>
+        <a href="#gestacao" class="btn">Acompanhar nossa jornada ↓</a>
+    </div>
+
+    <div class="hero-decoration">♡</div>
+</header>
+
+<main>
+
+    <section id="gestacao" class="section">
+        <div class="section-heading">
+            <span class="eyebrow">OS MESES E DIAS DO NOSSO BEBÊ</span>
+            <p>Cada semana é uma nova descoberta.</p>
+        </div>
+
+        <div class="counter-card">
+            <div class="baby-icon">♡</div>
+            <h3>Tempo de gestação</h3>
+
+            <div class="counter">
+                <div><strong id="weeks">13</strong><span>Semanas</span></div>
+                <div><strong id="days">5</strong><span>Dias</span></div>
+                <div><strong id="months">3</strong><span>Meses*</span></div>
+            </div>
+
+            <p id="pregnancy-message">Nosso bebê está crescendo!</p>
+        </div>
+    </section>
+
+    <section class="section growth-section">
+        <div class="section-heading">
+            <span class="eyebrow">ACOMPANHAMENTO SEMANAL</span>
+            <h2>Como nosso bebê está crescendo?</h2>
+            <p>Uma fruta, um tamanho e uma nova descoberta.</p>
+        </div>
+
+        <div class="growth-card">
+            <div class="fruit-area">
+                <span class="week-label" id="fruit-week">12ª SEMANA</span>
+                <div class="fruit-emoji" id="fruit-emoji">🍋</div>
+                <h3 id="fruit-name">Limão</h3>
+                <p id="fruit-description">Nosso bebê está do tamanho de um limão!</p>
+            </div>
+
+            <div class="measurements">
+                <div class="measurement">
+                    <span>Comprimento aproximado</span>
+                    <strong id="baby-size">5,4 cm</strong>
+                </div>
+
+                <div class="measurement">
+                    <span>Peso aproximado</span>
+                    <strong id="baby-weight">14 g</strong>
+                </div>
+
+                <div class="measurement">
+                    <span>Semana atual</span>
+                    <strong id="current-week">12 semanas</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="week-navigation">
+            <button id="previous-week">← Semana anterior</button>
+            <button id="current-week-btn">Semana atual</button>
+            <button id="next-week">Próxima semana →</button>
+        </div>
+
+        <p class="disclaimer">
+        </p>
+    </section>
+
+    <section class="section timeline-section">
+        <div class="section-heading">
+            <span class="eyebrow">NOSSA LINHA DO TEMPO</span>
+            <h2>Uma jornada de 40 semanas</h2>
+            <p>Veja os principais momentos da gestação.</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <span>01</span>
+                <div>
+                    <h3>Primeiro trimestre</h3>
+                    <p>Semanas 1 a 13 — início do desenvolvimento e formação dos principais órgãos.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span>02</span>
+                <div>
+                    <h3>Segundo trimestre</h3>
+                    <p>Semanas 14 a 27 — crescimento acelerado e desenvolvimento dos sentidos.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span>03</span>
+                <div>
+                    <h3>Terceiro trimestre</h3>
+                    <p>Semanas 28 a 40 — amadurecimento e preparação para a chegada do bebê.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section diary-section">
+        <div class="section-heading">
+            <span class="eyebrow">LEMBRANÇAS PARA SEMPRE</span>
+            <h2> Diário da gravidez</h2>
+            <p>Registre momentos que merecem ser lembrados.</p>
+        </div>
+
+        <div class="diary-card">
+            <label for="diary-date">Data do momento</label>
+            <input type="date" id="diary-date">
+
+            <label for="diary-text">O que queremos guardar?</label>
+            <textarea id="diary-text" placeholder="Hoje aconteceu algo especial..."></textarea>
+
+            <button id="save-memory" class="btn">Guardar lembrança ♡</button>
+
+            <div id="memories" class="memories"></div>
+        </div>
+    </section>
+
+    <section class="love-section">
+        <span>♡</span>
+        <h2>Duda, você já é uma mãe incrível!</h2>
+        <p>Mal podemos esperar para conhecer o rostinho do nosso maior amor.</p>
+        <strong>Com amor, papai.</strong>
+    </section>
+
+</main>
+
+<footer>
+    <p>Feito com muito amor para Duda & Bebê ♡</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
