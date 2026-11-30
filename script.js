@@ -32,7 +32,7 @@ const babyGrowth = {
     20: { fruit: "Banana", emoji: "🍌", size: "16,4 cm", weight: "300 g" },
     21: { fruit: "Cenoura", emoji: "🥕", size: "26,7 cm", weight: "360 g" },
     22: { fruit: "Mamão pequeno", emoji: "🥭", size: "27,8 cm", weight: "430 g" },
-    23: { fruit: "Toranja", emoji: "🍊", size: "28,9 cm", weight: "500 g" },
+    23: { fruit: "Picles", emoji: "🥒", size: "28,9 cm", weight: "500 g" },
     24: { fruit: "Milho", emoji: "🌽", size: "30 cm", weight: "600 g" },
     25: { fruit: "Couve-flor", emoji: "🥦", size: "34,6 cm", weight: "660 g" },
     26: { fruit: "Alface", emoji: "🥬", size: "35,6 cm", weight: "760 g" },
@@ -44,10 +44,10 @@ const babyGrowth = {
     32: { fruit: "Abóbora", emoji: "🎃", size: "42,4 cm", weight: "1,7 kg" },
     33: { fruit: "Abacaxi", emoji: "🍍", size: "43,7 cm", weight: "1,9 kg" },
     34: { fruit: "Melão", emoji: "🍈", size: "45 cm", weight: "2,15 kg" },
-    35: { fruit: "Melão grande", emoji: "🍈", size: "46,2 cm", weight: "2,4 kg" },
+    35: { fruit: "Batata doce", emoji: "🍠", size: "46,2 cm", weight: "2,4 kg" },
     36: { fruit: "Alface-romana", emoji: "🥬", size: "47,4 cm", weight: "2,6 kg" },
     37: { fruit: "Acelga", emoji: "🥬", size: "48,6 cm", weight: "2,9 kg" },
-    38: { fruit: "Abóbora pequena", emoji: "🎃", size: "49,8 cm", weight: "3,1 kg" },
+    38: { fruit: "Abóbora gigante", emoji: "🎃", size: "49,8 cm", weight: "3,1 kg" },
     39: { fruit: "Melancia pequena", emoji: "🍉", size: "50,7 cm", weight: "3,3 kg" },
     40: { fruit: "Melancia", emoji: "🍉", size: "51,2 cm", weight: "3,5 kg" }
 };
